@@ -9,12 +9,12 @@
 </p>
 
 <p align="center">
-  <img alt="Prévia do site: o Professor Cafeze no computador e a Jubiléia e a Tempestade Solar no celular" src="./readme/banner.jpg" width="80%">
+  <img alt="Prévia do site: o Professor Cafeze no computador e a Jubiléia e a Tempestade Solar no celular" src="./readme/banner.jpg" width="100%">
 </p>
 
 ## 📌 Sobre
 
-Esse é um site feito só com HTML, CSS e JavaScript, sem nenhuma biblioteca. Fiz ele em 2024, acompanhando uma aula do canal [Dev em Dobro](https://www.youtube.com/@DevemDobro).
+Esse é um site feito só com HTML, CSS e JavaScript, sem nenhuma biblioteca. Fiz ele em 2024, durante a **Semana do Zero ao Programador Contratado**, do canal [Dev em Dobro](https://www.youtube.com/@DevemDobro).
 
 O site mostra seis personagens: **Seu Clope, Vamplena, Jubiléia, Tempestade Solar, Loggineto e Professor Cafeze**. Cada um tem a sua "mania" de programador, como o Seu Clope, que não larga o COBOL por nada, e a Jubiléia, que não suporta tema claro no editor.
 
@@ -56,7 +56,7 @@ Como usar:
 
 ## 🙏 Créditos
 
-Projeto base criado pelo canal [**Dev em Dobro**](https://www.youtube.com/@DevemDobro), dos irmãos Ricardo e Roberto. Os personagens, as descrições e as imagens vieram do material da aula.
+Projeto base criado pelo canal [**Dev em Dobro**](https://www.youtube.com/@DevemDobro), dos irmãos Ricardo e Roberto, na **Semana do Zero ao Programador Contratado**. Os personagens, as descrições e as imagens vieram do material da aula.
 
 As imagens dos personagens e dos fundos foram **geradas por inteligência artificial**.
 
