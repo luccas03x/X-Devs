@@ -56,4 +56,4 @@ Como usar:
 
 ## 🙏 Créditos
 
-Projeto base criado pelo canal [**Dev em Dobro**](https://www.youtube.com/@DevemDobro), dos irmãos Ricardo e Roberto, na **Semana do Zero ao Programador Contratado**. Os personagens, as descrições e as imagens vieram do material da aula. Os X-Devs são uma paródia dos **X-Men**, que pertencem à **Marvel**. As imagens dos personagens e dos fundos foram **geradas por inteligência artificial**.
+Projeto base criado pelo canal [**Dev em Dobro**](https://www.youtube.com/@DevemDobro), dos irmãos Ricardo e Roberto, na Semana do Zero ao Programador Contratado. Os personagens, as descrições e as imagens vieram do material da aula. Os X-Devs são uma paródia dos **X-Men**, que pertencem à **Marvel**. As imagens dos personagens e dos fundos foram **geradas por inteligência artificial**.
